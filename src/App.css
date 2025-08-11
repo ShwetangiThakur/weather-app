@@ -1,0 +1,99 @@
+.app {
+  font-family: "Segoe UI", sans-serif;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  background: #f7f7f7;
+  color: #333;
+}
+
+.app-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-bar input {
+  padding: 10px;
+  width: 60%;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.search-bar button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background-color: #1976d2;
+}
+
+.error {
+  text-align: center;
+  color: red;
+  margin-bottom: 20px;
+}
+
+.current-weather {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.weather-main {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.forecast-container h2 {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.forecast-day {
+  margin-bottom: 30px;
+}
+
+.forecast-hourly {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 10px 0;
+}
+
+.forecast-card {
+  flex: 0 0 auto;
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  width: 90px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.forecast-card .temp {
+  font-weight: bold;
+}
+
+.forecast-card .time {
+  font-size: 0.9rem;
+  color: #555;
+}
